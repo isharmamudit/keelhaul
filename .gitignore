@@ -1,3 +1,5 @@
-keelhaul
+# Anchored to the repo root: an unanchored "keelhaul" also matches the
+# cmd/keelhaul directory, which silently left the CLI out of the first commit.
+/keelhaul
 *.test
 .DS_Store
